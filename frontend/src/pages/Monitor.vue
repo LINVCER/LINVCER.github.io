@@ -4,7 +4,7 @@
     <div class="page-header" style="margin-bottom:16px;">
       <div>
         <h2 class="page-title">监控中心</h2>
-        <p class="page-subtitle">实时作业状态 · 模型健康度 · 自动刷新</p>
+        <p class="page-subtitle">实时订单流 · 作业状态 · 模型健康度</p>
       </div>
       <div style="display:flex;align-items:center;gap:16px;">
         <div style="text-align:right;">
@@ -14,6 +14,61 @@
         <button class="btn btn-primary" @click="trigger('etl')" :disabled="running">运行 ETL</button>
         <button class="btn" @click="trigger('train')" :disabled="running">运行训练</button>
       </div>
+    </div>
+
+    <!-- ═══ Live Streaming Panel ═══ -->
+    <div class="live-panel" v-if="rtData">
+      <div class="live-bar">
+        <span class="live-dot"></span>
+        <span class="live-title">Real-Time Order Stream</span>
+        <span class="live-stats">
+          累计: <b>{{ (rtData.total_streamed||0).toLocaleString() }}</b> 单
+        </span>
+        <span class="live-stats" v-if="rtData.batches?.length">
+          最新批次: <b>{{ rtData.batches[0].batch_orders||0 }}</b> 单 ·
+          ₹<b>{{ Math.round(rtData.batches[0].batch_revenue||0).toLocaleString() }}</b>
+        </span>
+        <span class="live-time" v-if="rtData.batches?.length">
+          {{ fmtTs(rtData.batches[0].batch_ts) }}
+        </span>
+      </div>
+      <div class="live-grid" v-if="rtData.batches?.length">
+        <div class="live-item">
+          <div class="live-label">订单流 (最新批次)</div>
+          <div class="live-val">{{ (rtData.batches[0].batch_orders||0).toLocaleString() }}</div>
+        </div>
+        <div class="live-item">
+          <div class="live-label">营收</div>
+          <div class="live-val" style="color:#22c55e;">₹{{ Math.round(rtData.batches[0].batch_revenue||0).toLocaleString() }}</div>
+        </div>
+        <div class="live-item">
+          <div class="live-label">实时客单价</div>
+          <div class="live-val" style="color:#f59e0b;">₹{{ Math.round(rtData.batches[0].batch_avg_value||0) }}</div>
+        </div>
+        <div class="live-item">
+          <div class="live-label">实时评分</div>
+          <div class="live-val">{{ (rtData.batches[0].batch_avg_rating||0).toFixed(1) }}</div>
+        </div>
+        <div class="live-item">
+          <div class="live-label">热门城市</div>
+          <div class="live-val" style="font-size:16px;">
+            <span v-for="(cnt, city) in (rtData.batches[0].city_breakdown||{})" :key="city" style="margin-right:8px;">
+              {{ city }}<span style="color:#4f6ef7;"> {{ cnt }}</span>
+            </span>
+          </div>
+        </div>
+        <div class="live-item">
+          <div class="live-label">订单状态</div>
+          <div class="live-val" style="font-size:15px;">
+            <span v-for="(cnt, status) in (rtData.batches[0].status_breakdown||{})" :key="status" style="margin-right:8px;">
+              {{ status }}<span :style="{color: status==='Delivered'?'#22c55e':'#ef4444'}"> {{ cnt }}</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="live-panel live-off" v-else>
+      <span class="live-dot off"></span> 实时流未启动 · 运行 <code>python scripts/stream_server.py</code> + Spark Streaming 开启实时数据
     </div>
 
     <!-- ===== KPI 大数字行 ===== -->
@@ -94,11 +149,23 @@ import { api } from '../api.js'
 
 const now = ref(''), countdown = ref(30), running = ref(false)
 const summary = ref({}), monthly = ref([]), jobs = ref([]), metrics = ref([])
+const rtData = ref(null)  // realtime streaming data
 const cTrend = ref(null)
 let C = [], timers = []
 
 function ec(el) { if (!el) return; const c = echarts.init(el); C.push(c); return c }
 function fmt(t) { if (!t) return '-'; return new Date(t).toLocaleString('zh-CN', {month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}) }
+function fmtTs(ts) { if (!ts) return '-'; return new Date(ts).toLocaleString('zh-CN', {month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}) }
+
+async function loadRealtime() {
+  try {
+    const resp = await fetch('/api/realtime/latest')
+    if (resp.ok) {
+      const data = await resp.json()
+      rtData.value = data?.data || data
+    }
+  } catch(e) { /* streaming not running */ }
+}
 function gM(n) { const m = metrics.value.find(x=>x.model_name===n); return m ? Number(m.metric_value) : null }
 
 const modelHealth = computed(() => [
@@ -144,8 +211,9 @@ onMounted(async () => {
   now.value = new Date().toLocaleString('zh-CN',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})
   timers.push(setInterval(()=>{now.value=new Date().toLocaleString('zh-CN',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'})},1000))
   await load()
+  await loadRealtime()
   timers.push(setInterval(()=>{countdown.value--;if(countdown.value<=0)load()},1000))
-  // Responsive chart resize
+  timers.push(setInterval(loadRealtime, 3000))  // Realtime stream every 3s
   const onResize = () => { C.forEach(c => { try { c?.resize() } catch(_){} }) }
   window.addEventListener('resize', onResize)
   timers.push(() => window.removeEventListener('resize', onResize))
@@ -156,6 +224,34 @@ onBeforeUnmount(() => { timers.forEach(fn => { try { fn() } catch(_){} }); C.for
 <style scoped>
 .mon-root { padding:24px 32px; font-family:-apple-system,BlinkMacSystemFont,sans-serif; color:#1e293b; }
 @media (max-width:900px) { .mon-root { padding:16px; } }
+
+/* ── Live Streaming Panel ── */
+.live-panel {
+  background:linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-radius:14px; padding:14px 20px; margin-bottom:20px;
+  border:1px solid #1e3a5f; color:#e2e8f0;
+}
+.live-panel.live-off {
+  background:#f8fafc; color:#94a3b8; border:1px dashed #e2e8f0;
+  text-align:center; font-size:13px; padding:16px;
+}
+.live-panel.live-off code { background:#eef1fe; color:#4f6ef7; padding:1px 6px; border-radius:4px; font-size:12px; }
+.live-bar { display:flex; align-items:center; gap:16px; margin-bottom:10px; }
+.live-dot {
+  width:10px; height:10px; border-radius:50%; background:#22c55e;
+  animation: livePulse 1.5s ease-in-out infinite;
+}
+.live-dot.off { background:#e2e8f0; animation:none; }
+@keyframes livePulse { 0%,100% { opacity:1; box-shadow:0 0 6px #22c55e; } 50% { opacity:0.3; box-shadow:0 0 2px #22c55e; } }
+.live-title { font-size:15px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+.live-stats { font-size:13px; color:#94a3b8; }
+.live-stats b { color:#e2e8f0; }
+.live-time { margin-left:auto; font-size:11px; color:#64748b; }
+.live-grid { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; }
+@media (max-width:1200px) { .live-grid { grid-template-columns:repeat(3,1fr); } }
+.live-item { background:rgba(255,255,255,0.04); border-radius:10px; padding:10px 14px; }
+.live-label { font-size:10px; color:#64748b; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:4px; }
+.live-val { font-size:19px; font-weight:700; line-height:1.2; }
 
 .mon-top { display:flex; align-items:center; gap:24px; margin-bottom:24px; padding-bottom:12px; border-bottom:1px solid #e2e8f0; }
 .mon-title { font-size:20px; font-weight:700; }
