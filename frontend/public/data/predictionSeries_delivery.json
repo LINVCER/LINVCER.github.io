@@ -1,0 +1,305 @@
+{
+  "data": [
+    {
+      "actual_value": 12.9,
+      "idx": 0,
+      "model_name": "model_delivery",
+      "predicted_value": 14.788900143160506
+    },
+    {
+      "actual_value": 21.6,
+      "idx": 1,
+      "model_name": "model_delivery",
+      "predicted_value": 24.847424478986067
+    },
+    {
+      "actual_value": 11.4,
+      "idx": 2,
+      "model_name": "model_delivery",
+      "predicted_value": 12.612803476788745
+    },
+    {
+      "actual_value": 18.5,
+      "idx": 3,
+      "model_name": "model_delivery",
+      "predicted_value": 23.035692228177957
+    },
+    {
+      "actual_value": 14.1,
+      "idx": 4,
+      "model_name": "model_delivery",
+      "predicted_value": 16.45601826316187
+    },
+    {
+      "actual_value": 13.1,
+      "idx": 5,
+      "model_name": "model_delivery",
+      "predicted_value": 14.7364495541689
+    },
+    {
+      "actual_value": 58.5,
+      "idx": 6,
+      "model_name": "model_delivery",
+      "predicted_value": 52.9565118340333
+    },
+    {
+      "actual_value": 53.7,
+      "idx": 7,
+      "model_name": "model_delivery",
+      "predicted_value": 62.617736058057744
+    },
+    {
+      "actual_value": 13.3,
+      "idx": 8,
+      "model_name": "model_delivery",
+      "predicted_value": 16.7362776298678
+    },
+    {
+      "actual_value": 16.3,
+      "idx": 9,
+      "model_name": "model_delivery",
+      "predicted_value": 21.07130106660994
+    },
+    {
+      "actual_value": 15.2,
+      "idx": 10,
+      "model_name": "model_delivery",
+      "predicted_value": 17.831853438305142
+    },
+    {
+      "actual_value": 54.3,
+      "idx": 11,
+      "model_name": "model_delivery",
+      "predicted_value": 53.24755703815767
+    },
+    {
+      "actual_value": 12.2,
+      "idx": 12,
+      "model_name": "model_delivery",
+      "predicted_value": 18.346872289269257
+    },
+    {
+      "actual_value": 24.1,
+      "idx": 13,
+      "model_name": "model_delivery",
+      "predicted_value": 21.777714450836694
+    },
+    {
+      "actual_value": 16.7,
+      "idx": 14,
+      "model_name": "model_delivery",
+      "predicted_value": 19.01951476823943
+    },
+    {
+      "actual_value": 18.6,
+      "idx": 15,
+      "model_name": "model_delivery",
+      "predicted_value": 19.457037401922474
+    },
+    {
+      "actual_value": 22.6,
+      "idx": 16,
+      "model_name": "model_delivery",
+      "predicted_value": 22.82119821929785
+    },
+    {
+      "actual_value": 20.5,
+      "idx": 17,
+      "model_name": "model_delivery",
+      "predicted_value": 18.299407007657123
+    },
+    {
+      "actual_value": 24.9,
+      "idx": 18,
+      "model_name": "model_delivery",
+      "predicted_value": 21.95167504324073
+    },
+    {
+      "actual_value": 23.3,
+      "idx": 19,
+      "model_name": "model_delivery",
+      "predicted_value": 22.415541161291475
+    },
+    {
+      "actual_value": 18.7,
+      "idx": 20,
+      "model_name": "model_delivery",
+      "predicted_value": 15.898001365141438
+    },
+    {
+      "actual_value": 11.2,
+      "idx": 21,
+      "model_name": "model_delivery",
+      "predicted_value": 15.432359783445204
+    },
+    {
+      "actual_value": 18.5,
+      "idx": 22,
+      "model_name": "model_delivery",
+      "predicted_value": 22.342924889748367
+    },
+    {
+      "actual_value": 27.3,
+      "idx": 23,
+      "model_name": "model_delivery",
+      "predicted_value": 20.928218473895814
+    },
+    {
+      "actual_value": 19.4,
+      "idx": 24,
+      "model_name": "model_delivery",
+      "predicted_value": 20.150152053229466
+    },
+    {
+      "actual_value": 14.3,
+      "idx": 25,
+      "model_name": "model_delivery",
+      "predicted_value": 20.2136200201584
+    },
+    {
+      "actual_value": 15.7,
+      "idx": 26,
+      "model_name": "model_delivery",
+      "predicted_value": 19.442379507498732
+    },
+    {
+      "actual_value": 20.4,
+      "idx": 27,
+      "model_name": "model_delivery",
+      "predicted_value": 21.205697460754646
+    },
+    {
+      "actual_value": 16.9,
+      "idx": 28,
+      "model_name": "model_delivery",
+      "predicted_value": 19.023563822122348
+    },
+    {
+      "actual_value": 19.4,
+      "idx": 29,
+      "model_name": "model_delivery",
+      "predicted_value": 23.583815859319838
+    },
+    {
+      "actual_value": 15.1,
+      "idx": 30,
+      "model_name": "model_delivery",
+      "predicted_value": 20.856225388651204
+    },
+    {
+      "actual_value": 19.7,
+      "idx": 31,
+      "model_name": "model_delivery",
+      "predicted_value": 17.267200284121888
+    },
+    {
+      "actual_value": 20.5,
+      "idx": 32,
+      "model_name": "model_delivery",
+      "predicted_value": 22.038730761124388
+    },
+    {
+      "actual_value": 17.7,
+      "idx": 33,
+      "model_name": "model_delivery",
+      "predicted_value": 21.571861553389557
+    },
+    {
+      "actual_value": 11.9,
+      "idx": 34,
+      "model_name": "model_delivery",
+      "predicted_value": 13.165382284977827
+    },
+    {
+      "actual_value": 23.3,
+      "idx": 35,
+      "model_name": "model_delivery",
+      "predicted_value": 25.464437901178794
+    },
+    {
+      "actual_value": 24.5,
+      "idx": 36,
+      "model_name": "model_delivery",
+      "predicted_value": 20.51989670699212
+    },
+    {
+      "actual_value": 19.1,
+      "idx": 37,
+      "model_name": "model_delivery",
+      "predicted_value": 21.673692927944742
+    },
+    {
+      "actual_value": 17.9,
+      "idx": 38,
+      "model_name": "model_delivery",
+      "predicted_value": 18.77663688697313
+    },
+    {
+      "actual_value": 66.9,
+      "idx": 39,
+      "model_name": "model_delivery",
+      "predicted_value": 55.50860991082453
+    },
+    {
+      "actual_value": 20.0,
+      "idx": 40,
+      "model_name": "model_delivery",
+      "predicted_value": 16.59731729954744
+    },
+    {
+      "actual_value": 23.4,
+      "idx": 41,
+      "model_name": "model_delivery",
+      "predicted_value": 18.64761826440268
+    },
+    {
+      "actual_value": 19.0,
+      "idx": 42,
+      "model_name": "model_delivery",
+      "predicted_value": 16.448846759434645
+    },
+    {
+      "actual_value": 18.3,
+      "idx": 43,
+      "model_name": "model_delivery",
+      "predicted_value": 20.1038675543249
+    },
+    {
+      "actual_value": 15.9,
+      "idx": 44,
+      "model_name": "model_delivery",
+      "predicted_value": 16.93798418599292
+    },
+    {
+      "actual_value": 43.1,
+      "idx": 45,
+      "model_name": "model_delivery",
+      "predicted_value": 53.26183974528
+    },
+    {
+      "actual_value": 12.3,
+      "idx": 46,
+      "model_name": "model_delivery",
+      "predicted_value": 12.500558040354537
+    },
+    {
+      "actual_value": 48.6,
+      "idx": 47,
+      "model_name": "model_delivery",
+      "predicted_value": 40.425823678493614
+    },
+    {
+      "actual_value": 20.3,
+      "idx": 48,
+      "model_name": "model_delivery",
+      "predicted_value": 18.452384462076935
+    },
+    {
+      "actual_value": 50.1,
+      "idx": 49,
+      "model_name": "model_delivery",
+      "predicted_value": 52.51360668458432
+    }
+  ],
+  "ok": true
+}

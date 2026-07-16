@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "avg_revenue": 686.9768024439919,
+      "order_count": 491,
+      "rating": 1
+    },
+    {
+      "avg_revenue": 713.19462,
+      "order_count": 3000,
+      "rating": 2
+    },
+    {
+      "avg_revenue": 707.9274863125535,
+      "order_count": 10411,
+      "rating": 3
+    },
+    {
+      "avg_revenue": 705.6446157169856,
+      "order_count": 18515,
+      "rating": 4
+    },
+    {
+      "avg_revenue": 703.2670778123959,
+      "order_count": 26641,
+      "rating": 5
+    }
+  ],
+  "ok": true
+}

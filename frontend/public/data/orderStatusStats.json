@@ -1,0 +1,20 @@
+{
+  "data": [
+    {
+      "order_count": 96549,
+      "percentage": 0.9303685858829198,
+      "status": "Delivered"
+    },
+    {
+      "order_count": 4115,
+      "percentage": 0.03965309563960492,
+      "status": "Rejected"
+    },
+    {
+      "order_count": 3111,
+      "percentage": 0.029978318477475306,
+      "status": "Returned"
+    }
+  ],
+  "ok": true
+}

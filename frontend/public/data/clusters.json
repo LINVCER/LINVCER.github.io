@@ -1,0 +1,176 @@
+{
+  "data": [
+    {
+      "avg_rating": 4.12,
+      "avg_revenue": 481.82935779816484,
+      "cluster": 0,
+      "cluster_label": "高销量高评分",
+      "order_count": 109.0,
+      "restaurant_id": "20968206",
+      "restaurant_name": "Dilli Burger Adda"
+    },
+    {
+      "avg_rating": 4.285714285714286,
+      "avg_revenue": 456.356595744681,
+      "cluster": 0,
+      "cluster_label": "高销量高评分",
+      "order_count": 47.0,
+      "restaurant_id": "20968194",
+      "restaurant_name": "Dilli Burger Adda"
+    },
+    {
+      "avg_rating": 4.0,
+      "avg_revenue": 337.39176470588234,
+      "cluster": 0,
+      "cluster_label": "高销量高评分",
+      "order_count": 34.0,
+      "restaurant_id": "20968171",
+      "restaurant_name": "Dilli Burger Adda"
+    },
+    {
+      "avg_rating": 4.6923076923076925,
+      "avg_revenue": 378.978275862069,
+      "cluster": 0,
+      "cluster_label": "高销量高评分",
+      "order_count": 29.0,
+      "restaurant_id": "21467269",
+      "restaurant_name": "The Chicken Junction"
+    },
+    {
+      "avg_rating": 4.826086956521739,
+      "avg_revenue": 327.22499999999997,
+      "cluster": 0,
+      "cluster_label": "高销量高评分",
+      "order_count": 28.0,
+      "restaurant_id": "21523055",
+      "restaurant_name": "Masala Junction"
+    },
+    {
+      "avg_rating": 4.5,
+      "avg_revenue": 905.77,
+      "cluster": 1,
+      "cluster_label": "高销量低评分",
+      "order_count": 72.0,
+      "restaurant_id": "21143186",
+      "restaurant_name": "Tandoori Junction"
+    },
+    {
+      "avg_rating": 5.0,
+      "avg_revenue": 904.8973684210524,
+      "cluster": 1,
+      "cluster_label": "高销量低评分",
+      "order_count": 38.0,
+      "restaurant_id": "21145152",
+      "restaurant_name": "Tandoori Junction"
+    },
+    {
+      "avg_rating": 5.0,
+      "avg_revenue": 439.7335135135135,
+      "cluster": 1,
+      "cluster_label": "高销量低评分",
+      "order_count": 37.0,
+      "restaurant_id": "21114574",
+      "restaurant_name": "Dilli Burger Adda"
+    },
+    {
+      "avg_rating": 4.666666666666667,
+      "avg_revenue": 896.245625,
+      "cluster": 1,
+      "cluster_label": "高销量低评分",
+      "order_count": 16.0,
+      "restaurant_id": "21424296",
+      "restaurant_name": "Tandoori Junction"
+    },
+    {
+      "avg_rating": 4.332720588235294,
+      "avg_revenue": 754.3712529807152,
+      "cluster": 2,
+      "cluster_label": "低销量高评分",
+      "order_count": 4613.0,
+      "restaurant_id": "20659868",
+      "restaurant_name": "Aura Pizzas"
+    },
+    {
+      "avg_rating": 4.34018691588785,
+      "avg_revenue": 702.0304164780505,
+      "cluster": 2,
+      "cluster_label": "低销量高评分",
+      "order_count": 4418.0,
+      "restaurant_id": "20635699",
+      "restaurant_name": "Aura Pizzas"
+    },
+    {
+      "avg_rating": 4.447457627118644,
+      "avg_revenue": 552.6581301690013,
+      "cluster": 2,
+      "cluster_label": "低销量高评分",
+      "order_count": 2781.0,
+      "restaurant_id": "20554001",
+      "restaurant_name": "Swaad"
+    },
+    {
+      "avg_rating": 4.329787234042553,
+      "avg_revenue": 774.001862475428,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 2545.0,
+      "restaurant_id": "20882652",
+      "restaurant_name": "Aura Pizzas"
+    },
+    {
+      "avg_rating": 4.195454545454545,
+      "avg_revenue": 736.2898439785332,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 2051.0,
+      "restaurant_id": "21077127",
+      "restaurant_name": "Aura Pizzas"
+    },
+    {
+      "avg_rating": 4.3782383419689115,
+      "avg_revenue": 528.591358511837,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 1774.0,
+      "restaurant_id": "20320607",
+      "restaurant_name": "Swaad"
+    },
+    {
+      "avg_rating": 4.535433070866142,
+      "avg_revenue": 559.2206302131607,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 1079.0,
+      "restaurant_id": "20882713",
+      "restaurant_name": "Swaad"
+    },
+    {
+      "avg_rating": 4.353448275862069,
+      "avg_revenue": 749.6693369565222,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 920.0,
+      "restaurant_id": "21173951",
+      "restaurant_name": "Aura Pizzas"
+    },
+    {
+      "avg_rating": 4.253731343283582,
+      "avg_revenue": 669.7127077363903,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 698.0,
+      "restaurant_id": "21309083",
+      "restaurant_name": "Swaad"
+    },
+    {
+      "avg_rating": 4.5,
+      "avg_revenue": 704.4457142857144,
+      "cluster": 3,
+      "cluster_label": "低销量低评分",
+      "order_count": 28.0,
+      "restaurant_id": "21350931",
+      "restaurant_name": "Tandoori Junction"
+    }
+  ],
+  "ok": true
+}

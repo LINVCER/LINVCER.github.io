@@ -1,0 +1,245 @@
+{
+  "data": [
+    {
+      "details": {},
+      "metric_name": "R-squared",
+      "metric_value": 0.7083935809485862,
+      "model_name": "model_forecast_r2"
+    },
+    {
+      "details": {},
+      "metric_name": "RMSE",
+      "metric_value": 332.0856589776258,
+      "model_name": "model_forecast_rmse"
+    },
+    {
+      "details": {
+        "features": [
+          "order_count",
+          "total_spent",
+          "avg_order_value",
+          "avg_rating",
+          "days_since_last_order",
+          "avg_kpt",
+          "avg_distance"
+        ]
+      },
+      "metric_name": "AUC-ROC",
+      "metric_value": 0.9969942633899271,
+      "model_name": "model_churn_auc"
+    },
+    {
+      "details": {},
+      "metric_name": "Accuracy",
+      "metric_value": 0.9196224256292906,
+      "model_name": "model_churn_acc"
+    },
+    {
+      "details": {
+        "feature": "order_count"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.17452742551290007,
+      "model_name": "model_churn_coef_order_count"
+    },
+    {
+      "details": {
+        "feature": "total_spent"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.050387386965275935,
+      "model_name": "model_churn_coef_total_spent"
+    },
+    {
+      "details": {
+        "feature": "avg_order_value"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.005921251623868349,
+      "model_name": "model_churn_coef_avg_order_value"
+    },
+    {
+      "details": {
+        "feature": "avg_rating"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.022091091280439304,
+      "model_name": "model_churn_coef_avg_rating"
+    },
+    {
+      "details": {
+        "feature": "days_since_last_order"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": 1.8405533286725846,
+      "model_name": "model_churn_coef_days_since_last_order"
+    },
+    {
+      "details": {
+        "feature": "avg_kpt"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.010850771755766394,
+      "model_name": "model_churn_coef_avg_kpt"
+    },
+    {
+      "details": {
+        "feature": "avg_distance"
+      },
+      "metric_name": "Coefficient",
+      "metric_value": -0.0002911886240635962,
+      "model_name": "model_churn_coef_avg_distance"
+    },
+    {
+      "details": {},
+      "metric_name": "R-squared",
+      "metric_value": 0.8479796654188468,
+      "model_name": "model_delivery_r2"
+    },
+    {
+      "details": {},
+      "metric_name": "RMSE",
+      "metric_value": 5.059448822419088,
+      "model_name": "model_delivery_rmse"
+    },
+    {
+      "details": {
+        "features": [
+          "dist_num",
+          "dist_sq",
+          "dist_per_item",
+          "items_num",
+          "items_x_rating",
+          "rating_num",
+          "bill_num",
+          "hour",
+          "hour_sin",
+          "hour_cos",
+          "dow_sin",
+          "dow_cos",
+          "city_idx",
+          "delivery_idx"
+        ],
+        "importance": [
+          0.14646756346675666,
+          0.0,
+          0.016688127986667713,
+          0.037604076369073,
+          0.011767674063133723,
+          0.004088127801430405,
+          0.01871712536453344,
+          0.07170020587819774,
+          0.042425394988983865,
+          0.029938379424590007,
+          0.0077635287855894125,
+          0.006219153042472317,
+          0.008551975235599304,
+          0.5980686675929723
+        ]
+      },
+      "metric_name": "MAE",
+      "metric_value": 3.6496042842594627,
+      "model_name": "model_delivery_mae"
+    },
+    {
+      "details": {},
+      "metric_name": "Cancel_Rate",
+      "metric_value": 0.0,
+      "model_name": "model_cancel_rate"
+    },
+    {
+      "details": {
+        "features": [
+          "prev_order_count",
+          "recency_from_first",
+          "hist_avg_spend",
+          "hist_avg_rating",
+          "hist_avg_kpt",
+          "hist_avg_distance"
+        ],
+        "importance": [
+          0.05162460623954123,
+          0.027618506065071328,
+          0.8729093626872003,
+          0.016607506198128973,
+          0.015748065909515656,
+          0.015491952900542524
+        ]
+      },
+      "metric_name": "Accuracy",
+      "metric_value": 0.4678289000718907,
+      "model_name": "model_repurchase_acc"
+    },
+    {
+      "details": {},
+      "metric_name": "F1 Score",
+      "metric_value": 0.48333601946846394,
+      "model_name": "model_repurchase_f1"
+    },
+    {
+      "details": {
+        "features": [
+          "city_idx",
+          "avg_order_value",
+          "order_count",
+          "avg_rating",
+          "avg_distance"
+        ],
+        "importance": [
+          0.6314165040576889,
+          0.027262025620666125,
+          0.31867523136557496,
+          0.012286666132767085,
+          0.01035957282330283
+        ]
+      },
+      "metric_name": "Accuracy",
+      "metric_value": 1.0,
+      "model_name": "model_restaurant_tier_acc"
+    },
+    {
+      "details": {},
+      "metric_name": "F1 Score",
+      "metric_value": 1.0,
+      "model_name": "model_restaurant_tier_f1"
+    },
+    {
+      "details": {
+        "features": [
+          "order_count",
+          "total_spent",
+          "avg_order_value",
+          "avg_rating",
+          "recency_days",
+          "avg_kpt",
+          "avg_distance"
+        ],
+        "importance": [
+          0.10852428349214847,
+          0.6986377139698928,
+          0.18381957433886945,
+          0.0010035615078821108,
+          0.0038076655379945808,
+          0.002309329096626854,
+          0.0018978720565856644
+        ]
+      },
+      "metric_name": "AUC-ROC",
+      "metric_value": 0.9999113976032554,
+      "model_name": "model_vip_auc"
+    },
+    {
+      "details": {},
+      "metric_name": "Accuracy",
+      "metric_value": 0.995137299771167,
+      "model_name": "model_vip_acc"
+    },
+    {
+      "details": {},
+      "metric_name": "Threshold",
+      "metric_value": 7582.926411249973,
+      "model_name": "model_vip_threshold"
+    }
+  ],
+  "ok": true
+}

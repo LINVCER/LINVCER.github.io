@@ -1,0 +1,15 @@
+{
+  "data": {
+    "avg_order_value": 584.57,
+    "avg_rating": 4.153774993977355,
+    "delivery_rate": 0.9303685858829198,
+    "id": true,
+    "sla_rate": 0.9651746567092266,
+    "total_orders": 103775,
+    "total_revenue": 60663411.29,
+    "unique_customers": 12000,
+    "unique_restaurants": 80,
+    "updated_at": "2026-06-30T02:14:38.364802+08:00"
+  },
+  "ok": true
+}

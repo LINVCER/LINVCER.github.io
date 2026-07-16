@@ -1,0 +1,49 @@
+{
+  "data": [
+    {
+      "avg_distance": 4.315567464114985,
+      "avg_kpt": 17.33181626794249,
+      "avg_order_value": 706.43,
+      "avg_rating": 4.151043062200957,
+      "city": "Delhi NCR",
+      "customer_count": 10616,
+      "order_count": 26125,
+      "restaurant_count": 80,
+      "total_revenue": 18455447.3
+    },
+    {
+      "avg_distance": 4.335366315630056,
+      "avg_kpt": 17.33276005758018,
+      "avg_order_value": 705.89,
+      "avg_rating": 4.14038942344117,
+      "city": "Mumbai",
+      "customer_count": 8014,
+      "order_count": 13199,
+      "restaurant_count": 80,
+      "total_revenue": 9317013.78
+    },
+    {
+      "avg_distance": 4.347125132395288,
+      "avg_kpt": 17.322991375397102,
+      "avg_order_value": 703.18,
+      "avg_rating": 4.151006203661673,
+      "city": "Bangalore",
+      "customer_count": 8051,
+      "order_count": 13218,
+      "restaurant_count": 80,
+      "total_revenue": 9294598.21
+    },
+    {
+      "avg_distance": 4.296915285451146,
+      "avg_kpt": 17.43288827501533,
+      "avg_order_value": 703.01,
+      "avg_rating": 4.147636586863106,
+      "city": "Hyderabad",
+      "customer_count": 4975,
+      "order_count": 6516,
+      "restaurant_count": 80,
+      "total_revenue": 4580811.52
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,65 @@
+{
+  "data": [
+    {
+      "actual_orders": 8346,
+      "model_name": "monthly_forecast",
+      "month": "2024-03-01",
+      "predicted_orders": 8143.720373021811
+    },
+    {
+      "actual_orders": 8367,
+      "model_name": "monthly_forecast",
+      "month": "2024-04-01",
+      "predicted_orders": 8633.39535476373
+    },
+    {
+      "actual_orders": 8934,
+      "model_name": "monthly_forecast",
+      "month": "2024-05-01",
+      "predicted_orders": 8501.155677688697
+    },
+    {
+      "actual_orders": 9022,
+      "model_name": "monthly_forecast",
+      "month": "2024-06-01",
+      "predicted_orders": 8642.92000392294
+    },
+    {
+      "actual_orders": 8438,
+      "model_name": "monthly_forecast",
+      "month": "2024-07-01",
+      "predicted_orders": 9035.637100864971
+    },
+    {
+      "actual_orders": 8367,
+      "model_name": "monthly_forecast",
+      "month": "2024-08-01",
+      "predicted_orders": 8726.071379882256
+    },
+    {
+      "actual_orders": 8873,
+      "model_name": "monthly_forecast",
+      "month": "2024-09-01",
+      "predicted_orders": 9043.491596230557
+    },
+    {
+      "actual_orders": 9227,
+      "model_name": "monthly_forecast",
+      "month": "2024-10-01",
+      "predicted_orders": 9302.009505913222
+    },
+    {
+      "actual_orders": 9674,
+      "model_name": "monthly_forecast",
+      "month": "2024-11-01",
+      "predicted_orders": 9580.652341392646
+    },
+    {
+      "actual_orders": 10315,
+      "model_name": "monthly_forecast",
+      "month": "2024-12-01",
+      "predicted_orders": 9953.946666319092
+    }
+  ],
+  "ok": true
+}

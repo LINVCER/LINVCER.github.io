@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "avg_orders": 4.927150730889049,
+      "avg_per_order": 704.01,
+      "customer_count": 4173,
+      "segment": "成长客户",
+      "total_revenue": 14457899.76
+    },
+    {
+      "avg_orders": 5.060395212913999,
+      "avg_per_order": 688.79,
+      "customer_count": 3593,
+      "segment": "高潜力客户",
+      "total_revenue": 12434806.9
+    },
+    {
+      "avg_orders": 3.580487804878049,
+      "avg_per_order": 702.31,
+      "customer_count": 2665,
+      "segment": "休眠客户",
+      "total_revenue": 6697953.39
+    },
+    {
+      "avg_orders": 7.23991935483871,
+      "avg_per_order": 757.12,
+      "customer_count": 1488,
+      "segment": "VIP 高价值客户",
+      "total_revenue": 8057210.76
+    }
+  ],
+  "ok": true
+}

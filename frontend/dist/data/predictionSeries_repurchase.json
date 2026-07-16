@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "actual_value": 4.0,
+      "idx": 0,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 1,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 2,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 3,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 6.0,
+      "idx": 4,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 5,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 4.0,
+      "idx": 6,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 6.0,
+      "idx": 7,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 6.0,
+      "idx": 8,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 5.0,
+      "idx": 9,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 4.0,
+      "idx": 10,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 5.0,
+      "idx": 11,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 4.0,
+      "idx": 12,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 13,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 14,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 7.0,
+      "idx": 15,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 6.0,
+      "idx": 16,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 4.0,
+      "idx": 17,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 9.0,
+      "idx": 18,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 12.0,
+      "idx": 19,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 20.0,
+      "idx": 20,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 15.0,
+      "idx": 21,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 16.0,
+      "idx": 22,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 20.0,
+      "idx": 23,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 17.0,
+      "idx": 24,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 11.0,
+      "idx": 25,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 13.0,
+      "idx": 26,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 9.0,
+      "idx": 27,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 12.0,
+      "idx": 28,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 21.0,
+      "idx": 29,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 21.0,
+      "idx": 30,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 10.0,
+      "idx": 31,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 14.0,
+      "idx": 32,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 14.0,
+      "idx": 33,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 13.0,
+      "idx": 34,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 11.0,
+      "idx": 35,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 40.0,
+      "idx": 36,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 56.0,
+      "idx": 37,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 42.0,
+      "idx": 38,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 52.0,
+      "idx": 39,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 31.0,
+      "idx": 40,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 46.0,
+      "idx": 41,
+      "model_name": "model_repurchase",
+      "predicted_value": 35.0
+    },
+    {
+      "actual_value": 37.0,
+      "idx": 42,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 39.0,
+      "idx": 43,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 25.0,
+      "idx": 44,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 40.0,
+      "idx": 45,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 38.0,
+      "idx": 46,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 52.0,
+      "idx": 47,
+      "model_name": "model_repurchase",
+      "predicted_value": 4.0
+    },
+    {
+      "actual_value": 25.0,
+      "idx": 48,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 39.0,
+      "idx": 49,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 55.0,
+      "idx": 50,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 39.0,
+      "idx": 51,
+      "model_name": "model_repurchase",
+      "predicted_value": 35.0
+    },
+    {
+      "actual_value": 53.0,
+      "idx": 52,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    },
+    {
+      "actual_value": 39.0,
+      "idx": 53,
+      "model_name": "model_repurchase",
+      "predicted_value": 14.0
+    }
+  ],
+  "ok": true
+}

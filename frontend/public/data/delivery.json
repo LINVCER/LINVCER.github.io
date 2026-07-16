@@ -1,0 +1,41 @@
+{
+  "data": [
+    {
+      "avg_distance_km": 4.3414698967596985,
+      "avg_kpt_minutes": 17.373191590854844,
+      "avg_rider_wait_minutes": 5.560257589696409,
+      "delivery_type": "Bike",
+      "median_kpt": 17.4,
+      "order_count": 29349,
+      "p95_kpt": 27.7
+    },
+    {
+      "avg_distance_km": 4.315537768884426,
+      "avg_kpt_minutes": 17.308004002001027,
+      "avg_rider_wait_minutes": 5.579909954977492,
+      "delivery_type": "Scooter",
+      "median_kpt": 17.2,
+      "order_count": 9995,
+      "p95_kpt": 27.7
+    },
+    {
+      "avg_distance_km": 4.28209545040023,
+      "avg_kpt_minutes": 17.26785895227481,
+      "avg_rider_wait_minutes": 5.551849224845474,
+      "delivery_type": "Walk",
+      "median_kpt": 17.3,
+      "order_count": 9869,
+      "p95_kpt": 27.5
+    },
+    {
+      "avg_distance_km": 4.328501777552044,
+      "avg_kpt_minutes": 17.35307262569835,
+      "avg_rider_wait_minutes": 5.575439309294057,
+      "delivery_type": "Car",
+      "median_kpt": 17.4,
+      "order_count": 9845,
+      "p95_kpt": 27.8
+    }
+  ],
+  "ok": true
+}

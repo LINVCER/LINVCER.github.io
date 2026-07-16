@@ -1,0 +1,185 @@
+{
+  "data": [
+    {
+      "avg_rating": 4.088235294117647,
+      "city": "Delhi NCR",
+      "order_count": 612,
+      "rank": 1,
+      "restaurant_id": "REST_0054",
+      "restaurant_name": "Cafe Mocha",
+      "total_revenue": 371103.36
+    },
+    {
+      "avg_rating": 4.128813559322034,
+      "city": "Delhi NCR",
+      "order_count": 590,
+      "rank": 2,
+      "restaurant_id": "21350931",
+      "restaurant_name": "Tandoori Junction",
+      "total_revenue": 366531.46
+    },
+    {
+      "avg_rating": 4.164685908319185,
+      "city": "Delhi NCR",
+      "order_count": 589,
+      "rank": 3,
+      "restaurant_id": "REST_0057",
+      "restaurant_name": "Idli House",
+      "total_revenue": 365887.17
+    },
+    {
+      "avg_rating": 4.162029459901801,
+      "city": "Delhi NCR",
+      "order_count": 611,
+      "rank": 4,
+      "restaurant_id": "20968171",
+      "restaurant_name": "Dilli Burger Adda",
+      "total_revenue": 363180.34
+    },
+    {
+      "avg_rating": 4.162295081967213,
+      "city": "Delhi NCR",
+      "order_count": 610,
+      "rank": 5,
+      "restaurant_id": "20968194",
+      "restaurant_name": "Dilli Burger Adda",
+      "total_revenue": 361003.84
+    },
+    {
+      "avg_rating": 4.134185303514377,
+      "city": "Delhi NCR",
+      "order_count": 626,
+      "rank": 6,
+      "restaurant_id": "REST_0058",
+      "restaurant_name": "Spice Route",
+      "total_revenue": 360567.68
+    },
+    {
+      "avg_rating": 4.152960526315789,
+      "city": "Delhi NCR",
+      "order_count": 608,
+      "rank": 7,
+      "restaurant_id": "REST_0076",
+      "restaurant_name": "Swad Anusaar",
+      "total_revenue": 359388.82
+    },
+    {
+      "avg_rating": 4.113333333333333,
+      "city": "Delhi NCR",
+      "order_count": 600,
+      "rank": 8,
+      "restaurant_id": "REST_0067",
+      "restaurant_name": "Naan Stop",
+      "total_revenue": 359150.15
+    },
+    {
+      "avg_rating": 4.162337662337662,
+      "city": "Delhi NCR",
+      "order_count": 616,
+      "rank": 9,
+      "restaurant_id": "REST_0070",
+      "restaurant_name": "Curry Corner",
+      "total_revenue": 356518.42
+    },
+    {
+      "avg_rating": 4.130808950086059,
+      "city": "Delhi NCR",
+      "order_count": 581,
+      "rank": 10,
+      "restaurant_id": "REST_0069",
+      "restaurant_name": "Thali Express",
+      "total_revenue": 356298.68
+    },
+    {
+      "avg_rating": 4.176859504132231,
+      "city": "Delhi NCR",
+      "order_count": 605,
+      "rank": 11,
+      "restaurant_id": "20882652",
+      "restaurant_name": "Aura Pizzas",
+      "total_revenue": 355025.61
+    },
+    {
+      "avg_rating": 4.1122278056951425,
+      "city": "Delhi NCR",
+      "order_count": 597,
+      "rank": 12,
+      "restaurant_id": "REST_0056",
+      "restaurant_name": "Dhaba Express",
+      "total_revenue": 354732.45
+    },
+    {
+      "avg_rating": 4.166089965397924,
+      "city": "Delhi NCR",
+      "order_count": 578,
+      "rank": 13,
+      "restaurant_id": "20882713",
+      "restaurant_name": "Swaad",
+      "total_revenue": 354565.0
+    },
+    {
+      "avg_rating": 4.125,
+      "city": "Delhi NCR",
+      "order_count": 616,
+      "rank": 14,
+      "restaurant_id": "REST_0033",
+      "restaurant_name": "South Express",
+      "total_revenue": 354368.99
+    },
+    {
+      "avg_rating": 4.205169628432956,
+      "city": "Delhi NCR",
+      "order_count": 619,
+      "rank": 15,
+      "restaurant_id": "20968206",
+      "restaurant_name": "Dilli Burger Adda",
+      "total_revenue": 351313.97
+    },
+    {
+      "avg_rating": 4.12751677852349,
+      "city": "Delhi NCR",
+      "order_count": 596,
+      "rank": 16,
+      "restaurant_id": "REST_0045",
+      "restaurant_name": "South Express",
+      "total_revenue": 351164.11
+    },
+    {
+      "avg_rating": 4.129032258064516,
+      "city": "Delhi NCR",
+      "order_count": 620,
+      "rank": 17,
+      "restaurant_id": "REST_0062",
+      "restaurant_name": "Frankie Hub",
+      "total_revenue": 350890.7
+    },
+    {
+      "avg_rating": 4.170940170940171,
+      "city": "Delhi NCR",
+      "order_count": 585,
+      "rank": 18,
+      "restaurant_id": "REST_0032",
+      "restaurant_name": "Waffle World",
+      "total_revenue": 350450.85
+    },
+    {
+      "avg_rating": 4.212328767123288,
+      "city": "Delhi NCR",
+      "order_count": 584,
+      "rank": 19,
+      "restaurant_id": "REST_0024",
+      "restaurant_name": "Waffle World",
+      "total_revenue": 350298.58
+    },
+    {
+      "avg_rating": 4.233108108108108,
+      "city": "Delhi NCR",
+      "order_count": 592,
+      "rank": 20,
+      "restaurant_id": "REST_0050",
+      "restaurant_name": "South Express",
+      "total_revenue": 349587.18
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "avg_rating": 4.149236881526671,
+      "city": "Delhi NCR",
+      "order_count": 46061,
+      "total_revenue": 26899729.44
+    },
+    {
+      "avg_rating": 4.155748316934231,
+      "city": "Mumbai",
+      "order_count": 23172,
+      "total_revenue": 13600975.79
+    },
+    {
+      "avg_rating": 4.15643019395422,
+      "city": "Bangalore",
+      "order_count": 22892,
+      "total_revenue": 13383688.72
+    },
+    {
+      "avg_rating": 4.162575107296138,
+      "city": "Hyderabad",
+      "order_count": 11650,
+      "total_revenue": 6779017.34
+    }
+  ],
+  "ok": true
+}
